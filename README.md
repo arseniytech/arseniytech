@@ -36,7 +36,7 @@ A macOS menu bar app that charts steps, heart rate and sleep from my Fitbit Air 
 
 - 🏒 I coach a youth floorball team
 - 🏋️ Strength training
-- 🏃‍♂️ Marathons
+- 🏃‍♂️ Marathons (finished a 42,2km race in Saint-Petersburg, with the fastest time of my age)
 - 🚲 I built my own fixed-gear bike from a bare frame
 
 ## Languages

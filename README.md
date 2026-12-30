@@ -1,29 +1,33 @@
+# Hey, I'm Arseniy 👋
 
+Frontend developer at **YADRO**, student at Hexlet College. I build things for the web and, lately, teach machines to do the boring parts.
 
-# Hi there 👋
+## What I do
 
-I'm Fullstack developer and student in Hexlet College, **Information Systems & Programming**.  
-I build web projects, practice AI automatization and integration in my projects, learn fast, and enjoy contributing to real-world applications. Skilled in using AI tools not as simple code generators, but as a working environment for the rapid and controlled development of production-ready solutions.  
+- **Frontend engineering** — React, TypeScript, Safari devtools are my home. Currently shipping internal UI at YADRO.
+- **AI & agents** — deep-diving into how LLMs actually work under the hood, building my own agent tooling. The goal: stop prompting, start orchestrating.
+- **Swift side-projects** — because a menu bar that lives in my status bar shouldn't need a backend. Zero-deps, pure Swift, real APIs.
+- **Open-source experiments** — small, finished, documented. One repo, one idea.
 
-Currently looking for **job, internships, or projects** where I can grow and learn from developers.
-Check out my projects!
+## Stack
 
-## 📫 Contact me 
-<a href="https://t.me/arseniytech">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="30" alt="Telegram"/>
-</a>
-<a href="https://www.instagram.com/00arseniy/">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="30" alt="Instagram"/>
-</a>
-<a href="mailto:arseniytech@yahoo.com">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg" width="30" alt="Email"/>
-</a>
+`TypeScript` `React` `Swift` `SwiftUI` `Node.js` `Git` `Python`
 
----
+## Currently building
 
-## 🌍 Languages
-- Russian — Native  
-- English — B2–C1  
+**[healthbar](https://github.com/arseniytech/healthbar)** — a macOS menu bar widget pulling real health data straight from Google Health API. Steps, heart rate, sleep, all charted, no servers involved.
 
----
+## Outside the editor
 
+- 🏒 Coach a youth floorball team (2013–2015 born). Yes, the kids run faster than me now.
+- 🚲 Built my fixie literally from scratch — frame, wheels, everything. Still the best ride I've ever had.
+- 🏋️ Strength training. The squat numbers go up, the code quality stays high.
+- 🧩 Puzzles, music, and the occasional Skate 3 / The Crew 2 / Fortnite session.
+
+## Say hi
+
+Fluent in English and Slovak, fine in Russian:
+
+[![Telegram](https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg)](https://t.me/arseniytech)
+[![Instagram](https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png)](https://www.instagram.com/00arseniy/)
+[![Email](https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg)](mailto:arseniytech@yahoo.com)

@@ -20,7 +20,7 @@ Frontend developer at **YADRO**, student at Hexly College(2027). I build things 
 ## Outside the editor
 
 - 🏒 Coach a youth Floorball team (2013–2015 born). Yes, the kids run faster than me now.
-- 🚲 Built my fixie literally from scratch — frame, wheels, everything. Still the best ride I've ever had. <img src="'/Users/user/Desktop/photo_2026-12-30 16.27.38.jpeg'" width="100" alt="Red Rocket"/>
+- 🚲 Built my fixie literally from scratch — frame, wheels, everything. Still the best ride I've ever had. <img src="'/Users/user/Desktop/photo_2026-12-30 16.27.38.jpeg'" width="30" alt="Red Rocket"/>
 - 🏋️ Strength training. The squat numbers go up, the code quality stays high.
 - 🧩 Puzzles, music, and the occasional Skate 3 / The Crew 2 / Fortnite session.
 

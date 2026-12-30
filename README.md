@@ -11,7 +11,9 @@ Frontend developer at **YADRO**, student at Hexly College(2027). I build things 
 
 ## Stack
 
-`Angular` `TypeScript` `React` `Swift` `SwiftUI` `Node.js` `Git` `Python`
+`TypeScript` `React` `Vite` `Next.js` `Tailwind` `zustand` `Angular` `Node.js` `Express` `Sequelize` `Django` `Flask` `Swift` `SwiftUI` `Python` `OpenCV` `MediaPipe` `MCP SDK` `Git`
+
+Also in the toolbelt: **Claude**, **ChatGPT**, **DeepSeek** (via OpenCode), local **Qwen 3.5 4B** for the offline stuff.
 
 ## Currently building
 
@@ -24,10 +26,9 @@ Frontend developer at **YADRO**, student at Hexly College(2027). I build things 
 - 🏋️ Strength training. The squat numbers go up, the code quality stays high.
 - 🧩 Puzzles, music, and the occasional Skate 3 / The Crew 2 / Fortnite session.
 
-## Say hi
+## Languages
 
 Fluent in English and Slovak, fine in Russian:
-
 
 ## 📫 Contact me 
 
